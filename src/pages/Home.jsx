@@ -6,6 +6,7 @@ import Banner from "../components/Banner";
 import Collaborate from "../components/Collaborate";
 import Faqs from "../components/Faqs";
 import SubBanner from "../components/SubBanner";
+import SuccessStories from "../components/SuccessStories";
 
 
 const Home = () => {
@@ -16,6 +17,7 @@ const Home = () => {
       <PopularSkills></PopularSkills>
       <Experts></Experts>
       <HowItWorks></HowItWorks>
+      <SuccessStories ></SuccessStories>
       <Faqs></Faqs>
       <SubBanner></SubBanner>
     </div>
