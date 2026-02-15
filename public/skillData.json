@@ -94,5 +94,53 @@
     "description": "This course introduces you to the key concepts and strategies of digital marketing, helping you establish a strong online presence for your business or personal brand. Led by marketing expert Tom Richardson, the sessions cover social media marketing, search engine optimization (SEO), Google Ads, email campaigns, and content creation. You’ll learn how to identify your target audience, analyze competitors, and create effective campaigns that drive engagement and sales. The course includes real-world case studies and hands-on projects, giving you practical experience in planning and executing successful digital marketing strategies.",
     "image": "https://i.ibb.co.com/whv7nwgY/08.png",
     "category": "Business & Marketing"
+  }, 
+  {
+    "skillId": 9,
+    "skillName": "Introduction to Graphic Design",
+    "providerName": "Emily Carter",
+    "providerEmail": "emily@skillswap.com",
+    "price": 18,
+    "rating": 4.6,
+    "slotsAvailable": 6,
+    "description": "This course provides a comprehensive introduction to graphic design principles and tools. Guided by creative designer Emily Carter, you will explore color theory, typography, layout design, and branding fundamentals. The sessions include hands-on practice with popular design software, enabling you to create logos, social media graphics, and marketing materials. By the end of the course, you will have a small portfolio showcasing your original design projects.",
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+    "category": "Design & Creativity"
+  },
+  {
+    "skillId": 10,
+    "skillName": "Web Development Bootcamp",
+    "providerName": "Jason Lee",
+    "providerEmail": "jason@skillswap.com",
+    "price": 30,
+    "rating": 4.8,
+    "slotsAvailable": 5,
+    "description": "In this intensive bootcamp, instructor Jason Lee teaches you the fundamentals of front-end and back-end web development. You will learn HTML, CSS, JavaScript, and an introduction to Node.js and databases. Through practical coding exercises and real-world projects, you will build responsive websites and dynamic web applications. This course is ideal for beginners who want to start a career in web development or build their own web projects.",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "category": "Programming & Tech"
+  },
+  {
+    "skillId": 12,
+    "skillName": "Personal Finance Planning",
+    "providerName": "Michael Thompson",
+    "providerEmail": "michael@skillswap.com",
+    "price": 20,
+    "rating": 4.5,
+    "slotsAvailable": 7,
+    "description": "This practical course on personal finance planning is led by financial advisor Michael Thompson. You will learn how to create a budget, manage debt, build an emergency fund, and start investing wisely. The sessions also cover retirement planning and understanding different investment options such as stocks, bonds, and mutual funds. By the end of the course, you will have a personalized financial plan to achieve your long-term goals.",
+    "image": "https://images.unsplash.com/photo-1565514020179-026b92b84bb6",
+    "category": "Finance & Investment"
+  },
+  {
+    "skillId": 13,
+    "skillName": "Public Speaking & Communication Skills",
+    "providerName": "Laura Bennett",
+    "providerEmail": "laura@skillswap.com",
+    "price": 19,
+    "rating": 4.7,
+    "slotsAvailable": 8,
+    "description": "Enhance your confidence and communication abilities in this interactive public speaking course by Laura Bennett. You will learn techniques to overcome stage fright, structure compelling presentations, and engage your audience effectively. The program includes live speaking exercises, peer feedback, and storytelling strategies to help you communicate clearly in professional and social settings.",
+    "image": "https://images.unsplash.com/photo-1515165562835-c4c8c2b9e1b0",
+    "category": "Personal Development"
   }
 ]
