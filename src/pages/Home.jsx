@@ -7,6 +7,7 @@ import Collaborate from "../components/Collaborate";
 import Faqs from "../components/Faqs";
 import SubBanner from "../components/SubBanner";
 import SuccessStories from "../components/SuccessStories";
+import WhyChooseSkillCircle from "../components/WhyChooseSkillCircle";
 
 
 const Home = () => {
@@ -18,6 +19,7 @@ const Home = () => {
       <Experts></Experts>
       <HowItWorks></HowItWorks>
       <SuccessStories ></SuccessStories>
+      <WhyChooseSkillCircle></WhyChooseSkillCircle>
       <Faqs></Faqs>
       <SubBanner></SubBanner>
     </div>
